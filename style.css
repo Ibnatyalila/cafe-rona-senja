@@ -1,0 +1,187 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f2e6b8 0%, #f2bfb4 100%);
+  min-height: 100vh;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #f28695 0%, #f2bfb4 100%) !important;
+    box-shadow: 0 2px 10px 0px rgba(219, 115, 129, 0.3);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 25px;
+    color: white !important;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: 500px;
+}
+
+.nav-link:hover {
+    color: #f2e6b8 !important;
+}
+
+.badge {
+    font-size: 12px;
+    background-color: #f1cca6 !important;
+    color: #333;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, rgba(242, 134, 149, 0.8), rgba(242, 191, 180, 0.8));
+    min-height: 500px;
+}
+
+.hero-section h1 {
+    text-shadow: 2px 2px 4px 2px rgba(0, 0, 0, 0.3);
+}
+
+.btn {
+    transition: all 0.3s ease;
+    border: none;
+    font-weight: 600;
+}
+
+.btn-hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px 0 rgba(0, 0, 0, 0.2);
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #f1cca6, #f2e6b8) !important;
+    color: #333;
+}
+
+.btn-warning:hover {
+    background: linear-gradient(135deg, #e5bf95, #e6d9a7) !important;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #f28695, #f2bfb4) !important;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #e07584, #e5aea3) !important;
+}
+
+.btn-succes {
+    background: linear-gradient(135deg, #f2bfb4, #f1cca6) !important;
+    color: #333;
+}
+
+.btn-succes:hover {
+    background: linear-gradient(135deg, #e5aea3, #e5bf95) !important;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #F28695, #F28695) !important;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg, #e07584, #d96474) !important;
+}
+
+#produk {
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+}
+
+#keranjang {
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.section-title {
+    color: #f28695;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 2px 10px 0 rgba(242, 134, 149, 0.2);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px 0 rgba(242, 134, 149, 0.4);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.1);
+}
+
+.card-title {
+    color: #F28695;
+    font-weight: bold;
+}
+
+.card-text.price {
+    color: #F28695;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.cart-card {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 2px 10px 0 rgba(242, 134, 149, 0.2);
+}
+
+.summary-card {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 5px 20px 0 rgba(242, 134, 149, 0.3);
+    background: linear-gradient(135deg, #ffffff, #F2E6B8);
+}
+
+.summary-title {
+    color: #F28695;
+}
+
+.total-price {
+    color: #F28695;
+}
+
+.alert-info {
+    background: linear-gradient(135deg, #F2BFB4, #F1CCA6);
+    border: none;
+    color: #333;
+    border-radius: 15px;
+}
+
+footer {
+    background: linear-gradient(90deg, #F28695 0%, #F2BFB4 100%) !important;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+.hero-section {
+    min-height: 400px;
+}
+
+.hero-section h1 {
+    font-size: 40px;
+}
+
+.card-img-top {
+    height: 200px;
+}
