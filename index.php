@@ -282,11 +282,11 @@
                         <div id="daftar-keranjang"></div>
                     </div>
                     
-                    <!-- Ringkasan Pesanan -->
+                    <!-- Rincian Pesanan -->
                     <div class="col-lg-4">
                         <div class="card summary-card">
                             <div class="card-body">
-                                <h5 class="card-title fw-bold summary-title">Ringkasan Pesanan</h5>
+                                <h5 class="card-title fw-bold summary-title">Rincian Pesanan</h5>
                                 <hr>
                                 <div class="d-flex justify-content-between mb-2">
                                     <span>Subtotal:</span>
@@ -324,7 +324,7 @@
                             <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
                         </div>
                         <div class="mb-3">
-                            <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+                            <label for="exampleFormControlTextarea1" class="form-label">Kritik dan Saran</label>
                             <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
                         </div>
                         <button class="btn btn-primary">Submit</button>
