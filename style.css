@@ -86,6 +86,33 @@ body {
     background: linear-gradient(135deg, #e07584, #d96474) !important;
 }
 
+.btn-filter {
+    margin: 5px;
+    padding: 10px 25px;
+    border: 2px solid #f28695;
+    background-color: white;
+    color: #f28695;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-filter:hover {
+    background-color: #f2bfb4;
+    color: white;
+    border-color: #f2bfb4;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(242, 134, 149, 0.3);
+}
+
+.btn-filter.active {
+    background: linear-gradient(135deg, #f28695, #f2bfb4);
+    color: white;
+    border-color: #f28695;
+    box-shadow: 0 4px 12px rgba(242, 134, 149, 0.4);
+}
+
 #produk {
     background-color: rgba(255, 255, 255, 0.8);
     backdrop-filter: blur(10px);
